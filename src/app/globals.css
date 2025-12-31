@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+/* Quiet Luxury Color Palette */
+:root {
+  --soft-cream: #F9F6F2;
+  --dusty-rose: #D4A5A5;
+  --dusty-rose-light: #E8C5C5;
+  --dusty-rose-dark: #B88888;
+  --mocha-mousse: #967259;
+  --mocha-light: #B8947E;
+  --mocha-dark: #7A5C48;
+  --warm-white: #FDFCFB;
+  --soft-gray: #6B6B6B;
+  --charcoal: #2D2D2D;
+
+  --background: var(--soft-cream);
+  --foreground: var(--charcoal);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-soft-cream: var(--soft-cream);
+  --color-dusty-rose: var(--dusty-rose);
+  --color-dusty-rose-light: var(--dusty-rose-light);
+  --color-dusty-rose-dark: var(--dusty-rose-dark);
+  --color-mocha: var(--mocha-mousse);
+  --color-mocha-light: var(--mocha-light);
+  --color-mocha-dark: var(--mocha-dark);
+  --color-warm-white: var(--warm-white);
+  --color-soft-gray: var(--soft-gray);
+  --color-charcoal: var(--charcoal);
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--soft-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--dusty-rose);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--dusty-rose-dark);
+}
+
+/* Selection color */
+::selection {
+  background: var(--dusty-rose-light);
+  color: var(--charcoal);
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--dusty-rose);
+  outline-offset: 2px;
+}
+
+/* Image zoom container */
+.image-zoom-container {
+  overflow: hidden;
+}
+
+.image-zoom-container img {
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-zoom-container:hover img {
+  transform: scale(1.08);
+}
